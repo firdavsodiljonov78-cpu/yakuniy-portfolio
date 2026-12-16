@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do'stlarim</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Firdavs<span>.uz</span></a>
+
+            <!-- Desktop menyu -->
+            <nav class="nav-links" aria-label="Asosiy navigatsiya">
+                <a href="index.html">Asosiy</a>
+                <a href="oila.html">Mening oilam</a>
+                <a href="dostlarim.html">Mening do'stlarim</a>
+                <a href="loyihalar.html">Loyihalar</a>
+            </nav>
+
+            <!-- Mobil menyu tugmasi -->
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Menyuni ochish" aria-expanded="false">
+                ☰
+            </button>
+        </div>
+
+        <!-- Mobil menyu ro'yxati -->
+        <nav id="mobile-nav" class="mobile-nav" aria-label="Mobil navigatsiya">
+            <a href="index.html" class="mobile-item">Asosiy</a>
+            <a href="oila.html" class="mobile-item">Mening oilam</a>
+            <a href="dostlarim.html" class="mobile-item">Mening do'stlarim</a>
+            <a href="loyihalar.html" class="mobile-item">Loyihalar</a>
+        </nav>
+    </header>
+
+
+    <section id="dostlarim" class="section-slate">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mening do'stlarim</h2>
+                <p class="section-subtitle">Ishonchli va qadrdon do'stlarim davrasi.</p>
+            </div>
+
+            <div class="family-grid">
+                <article class="family-card">
+                    <img class="family-photo" style="object-position: 50% 20%;" src="./images/anime amir.png" alt="Amirbek Sharifbayev">
+                    <div class="family-body">
+                        
+                        <h3 class="card-name">Amirbek Sharifbayev</h3>
+                        <p class="card-meta">Shaxmat va IT</p>
+                        <p class="card-desc">
+                            Mening bolalikdagi ishonchli va aziz do'stim. Birga shaxmat o‘ynaymiz va IT yangiliklarini muhokama qilamiz.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="family-card">
+                    <img class="family-photo" src="./images/mening dostim.jpg" alt="Shahboz Xolto'rayev">
+                    <div class="family-body">
+                        <h3 class="card-name">Shahboz Xolto'rayev</h3>
+                        <p class="card-meta">PDP Junior • Dasturchi</p>
+                        <p class="card-desc">
+                            PDP Junior doirasida bir guruhda tahsil olamiz.
+                            Birgalikda veb-loyihalar ustida ishlaymiz.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="family-card">
+                    <img class="family-photo" src="./images/photo_2026-12-15_18-57-32.jpg" alt="Firdavs To'rayev">
+                    <div class="family-body">
+                        <h3 class="card-name">Firdavs To'rayev</h3>
+                        <p class="card-meta">Sayohat va suhbat</p>
+                        <p class="card-desc">
+                            Yaqin do'stim, har kuni birga sayr qilamiz va bir-birimiz bilan yaxshi munosabatda bo'lamiz.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="family-card">
+                    <img class="family-photo" src="./images/Hojiakbar dostim.jpg" alt="Axmedov Hojiakbar">
+                    <div class="family-body">
+                        <span class="role-badge">Sinfdosh do'stim</span>
+                        <h3 class="card-name">Axmedov Hojiakbar</h3>
+                        <p class="card-meta">Maktab • Sinfdosh</p>
+                        <p class="card-desc">
+                            Maktabdagi eng yaqin sinfdoshim. Har kuni maktabda birga tahsil olamiz.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="family-card">
+                    <img class="family-photo" src="./images/mening dostim2.jpg" alt="Do'stim">
+                    <div class="family-body">
+                        <span class="role-badge">Yaqin do'stim</span>
+                        <h3 class="card-name">Abdubosit Zoirov</h3>
+                        <p class="card-meta">Do'stlik • Birgalik</p>
+                        <p class="card-desc">
+                            Qiziqarli suhbatlar va birgalikdagi mashg'ulotlar bizni yaqin do'stlarga aylantirgan.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="family-card">
+                    <img class="family-photo" src="./images/abdurahmon.jpg" alt="Do'stim">
+                    <div class="family-body">
+                        <span class="role-badge">Yaxshi do'stim</span>
+                        <h3 class="card-name">Abdurahmon</h3>
+                        <p class="card-meta">Yordam • Ishonch</p>
+                        <p class="card-desc">
+                            Har doim qo'llab-quvvatlaydigan, birga yangi narsalarni o'rganishni yoqtiradigan do'stim.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileNav = document.getElementById('mobile-nav');
+
+        menuToggle.addEventListener('click', () => {
+            const isOpen = mobileNav.classList.toggle('open');
+            menuToggle.setAttribute('aria-expanded', String(isOpen));
+            menuToggle.setAttribute('aria-label', isOpen ? 'Menyuni yopish' : 'Menyuni ochish');
+        });
+
+        document.querySelectorAll('.mobile-item').forEach((item) => {
+            item.addEventListener('click', () => {
+                mobileNav.classList.remove('open');
+                menuToggle.setAttribute('aria-expanded', 'false');
+            });
+        });
+    </script>
+</body>
+</html>
